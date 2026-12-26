@@ -1,20 +1,14 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hole-dark.svg">
-  <img src="assets/hole-light.svg" width="100%" alt="A black hole drifting past the name Afief, bending the letters">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/hole-still-dark.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hole-still-light.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hole-dark.webp">
+  <img src="assets/hole-light.webp" width="846" height="356" alt="A black hole drifting past the name Afief, bending the letters">
 </picture>
 
-**Afief Abdurrahman**, full-stack engineer in Indonesia. I build software with a team of AI agents.
+## I build software with a team of AI agents.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/facts-dark.svg">
-  <img src="assets/facts-light.svg" width="600" alt="Code: Go, TypeScript, Kotlin, Swift. Web: Next.js, Postgres, Kubernetes. Degree: Physics, minor in Mathematics, ITB. Method: change one thing, measure, repeat. Awards: 2nd at Global Hackatom Indonesia 2025, Top 50 Bangkit capstone 2024. Game: Valorant, peak Immortal 3. Fuel: Sambal.">
-</picture>
+They write most of the code. I own the decisions, the reviews and the proof that it works. Right now that means payments for merchants in Indonesia, in Go, TypeScript, Kotlin and Swift.
 
-<br>
+Off the clock: Valorant (peak Immortal 3) and too much sambal.
 
-<p>
-  <a href="https://afiefabd.com"><img src="assets/badge-site.svg" alt="Site: afiefabd.com"></a>
-  <a href="https://linkedin.com/in/mafiefa/"><img src="assets/badge-linkedin.svg" alt="LinkedIn: mafiefa"></a>
-  <a href="mailto:afief@afiefabd.com"><img src="assets/badge-mail.svg" alt="Mail: afief@afiefabd.com"></a>
-  <a href="https://www.npmjs.com/package/@afiefabd/design"><img src="assets/badge-design.svg" alt="Design system on npm"></a>
-</p>
+[afiefabd.com](https://afiefabd.com) · [LinkedIn](https://linkedin.com/in/mafiefa/) · [afief@afiefabd.com](mailto:afief@afiefabd.com)
