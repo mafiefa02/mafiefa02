@@ -1,6 +1,5 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/hole-still-dark.webp">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hole-still-light.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hole-still.webp">
   <source media="(prefers-color-scheme: dark)" srcset="assets/hole-dark.webp">
   <img src="assets/hole-light.webp" width="846" alt="A black hole drifting past the name Afief, bending the letters">
 </picture>
